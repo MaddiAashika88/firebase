@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "959811709314",
+    "project_id": "cw14fcm-aashika",
+    "storage_bucket": "cw14fcm-aashika.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959811709314:android:04a4f0b343e972ab8e479b",
+        "android_client_info": {
+          "package_name": "com.example.cw14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcvk5V8apC3FrQ3pg9NEB-_MrL4DHRQMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
